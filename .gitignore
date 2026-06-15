@@ -1,0 +1,32 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Test/results/logs
+TestResults/
+*.log
+*.trx
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db

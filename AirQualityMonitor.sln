@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11822.322 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirQualityMonitor.Contracts", "AirQualityMonitor.Contracts\AirQualityMonitor.Contracts.csproj", "{A57EB8C2-26B0-4C56-9F71-9F9300F88A10}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirQualityMonitor.Application", "AirQualityMonitor.Application\AirQualityMonitor.Application.csproj", "{64E3F6A5-9CFB-44B7-90E5-11ACF64BB119}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirQualityMonitor.Infrastructure", "AirQualityMonitor.Infrastructure\AirQualityMonitor.Infrastructure.csproj", "{57E7EA63-5B97-4A60-8E7C-5D4559E76B45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirQualityMonitor.WinForms", "AirQualityMonitor.WinForms\AirQualityMonitor.WinForms.csproj", "{49960154-042A-46B7-B766-21665F1F5DF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A57EB8C2-26B0-4C56-9F71-9F9300F88A10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A57EB8C2-26B0-4C56-9F71-9F9300F88A10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A57EB8C2-26B0-4C56-9F71-9F9300F88A10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A57EB8C2-26B0-4C56-9F71-9F9300F88A10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64E3F6A5-9CFB-44B7-90E5-11ACF64BB119}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64E3F6A5-9CFB-44B7-90E5-11ACF64BB119}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64E3F6A5-9CFB-44B7-90E5-11ACF64BB119}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64E3F6A5-9CFB-44B7-90E5-11ACF64BB119}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57E7EA63-5B97-4A60-8E7C-5D4559E76B45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57E7EA63-5B97-4A60-8E7C-5D4559E76B45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57E7EA63-5B97-4A60-8E7C-5D4559E76B45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57E7EA63-5B97-4A60-8E7C-5D4559E76B45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49960154-042A-46B7-B766-21665F1F5DF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49960154-042A-46B7-B766-21665F1F5DF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49960154-042A-46B7-B766-21665F1F5DF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49960154-042A-46B7-B766-21665F1F5DF7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
